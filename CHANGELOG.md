@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-05
+
 ### Changed
 
 - Bumped `@reticulum/core` to 0.11.0 and `@reticulum/dacar` to 1.9.0 (reticulum-js 0.11.0 line)
