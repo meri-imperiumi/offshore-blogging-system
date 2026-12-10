@@ -42,13 +42,11 @@
     "@noflo/noflo": "^2.0.0-alpha.14",
     "@noflo/assembly": "^2.0.0-alpha.14",
     "@noflo/core": "^2.0.0-alpha.1",
+    "@noflo/loader-node": "^2.0.0-alpha.14",
     "sharp": "^0.35.3"
   },
   "engines": {
     "node": ">=22.13.0"
-  },
-  "devDependencies": {
-    "@noflo/loader-node": "^2.0.0-alpha.14"
   },
   "publishConfig": {
     "access": "public"
