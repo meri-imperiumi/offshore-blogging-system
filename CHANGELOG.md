@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-10
+
 ### Fixed
 
 - Moved `@noflo/loader-node` from `devDependencies` to `dependencies`: `scripts/cloud-server.js` imports it at runtime, so production-only installs failed to start the cloud server
